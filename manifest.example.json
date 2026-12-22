@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "client/example.dat",
+      "url": "https://drive.google.com/uc?export=download&id=REPLACE_WITH_FILE_ID",
+      "size": 123456,
+      "sha256": "REPLACE_WITH_64_CHAR_SHA256"
+    }
+  ]
+}
